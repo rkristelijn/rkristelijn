@@ -5,7 +5,7 @@ I build developer-facing tooling: small, sharp, reusable things in the terminal,
 security guardrails that make the right thing the easy thing, and I ship the
 whole chain — code, tests, publish, distribute.
 
-> Passionate about JavaScript/TypeScript. Simple, to-the-point code. Build it
+> Passionate about JavaScript/TypeScript. Simple, to-the-point code. Fix it
 > once, let it scale.
 
 📫 [LinkedIn](https://www.linkedin.com/in/remikristelijn/) · open to AppSec / Security Automation conversations
@@ -16,7 +16,7 @@ whole chain — code, tests, publish, distribute.
   clear errors, so the problem can't quietly come back.
 - **Make complex things simple** — the value is in the abstraction, not the cleverness.
 - **Data first** — scanner output, pipeline health, real numbers over opinions.
-- **Build it once, let it scale** — governance tools and shared components, not
+- **Fix once, let it scale** — governance tools and shared components, not
   hand-work per repo.
 
 ## 🔧 Published tools & plugins
@@ -115,4 +115,4 @@ TypeScript · Node.js · React/Next.js · Go · C++ · Shell · GitLab CI · Clo
 
 ---
 
-<sub>Focus: developer experience × security. Terminal-first. Build once, scale.</sub>
+<sub>Focus: developer experience × security. Terminal-first. Fix once, scale.</sub>
