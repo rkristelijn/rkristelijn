@@ -23,7 +23,7 @@
       "title": "ESLint plugins",
       "packages": [
         { "npm": "eslint-plugin-nextjs-enforce-use-client", "repo": "eslint-plugin-nextjs-enforce-use-client", "desc": "Enforce `use client` in Next.js" },
-        { "npm": "eslint-plugin-nextjs-enforce-runtime-edge", "repo": "eslint-plugin-nextjs-enforce-runtime-edge", "desc": "Enforce edge runtime for Cloudflare" },
+        { "npm": "eslint-plugin-nextjs-enforce-runtime-edge", "repo": "eslint-plugin-nextjs-enforce-runtime-edge", "desc": "Legacy, deprecated: enforce edge runtime for next-on-pages" },
         { "npm": "@rkristelijn/eslint-plugin-mui", "repo": "eslint-plugin-mui", "desc": "Extended custom ESLint rules for MUI" }
       ]
     },
