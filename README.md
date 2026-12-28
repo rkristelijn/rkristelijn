@@ -8,7 +8,7 @@ whole chain — code, tests, publish, distribute.
 > Passionate about JavaScript/TypeScript. Simple, to-the-point code. Build it
 > once, let it scale.
 
-📫 [LinkedIn](https://www.linkedin.com/in/remikristelijn/) · open to DevSecOps / Platform / AppSec conversations
+📫 [LinkedIn](https://www.linkedin.com/in/remikristelijn/) · open to AppSec / Security Automation conversations
 
 ## 🧭 How I work
 
