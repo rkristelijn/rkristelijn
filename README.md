@@ -57,7 +57,7 @@ Everything below is on npm — `npx` or `npm i` and go.
 | Package | Monthly downloads | Stars | What it does |
 |---|---|---|---|
 | [`eslint-plugin-nextjs-enforce-use-client`](https://www.npmjs.com/package/eslint-plugin-nextjs-enforce-use-client) | 2,666 | ★6 | Enforce `use client` in Next.js |
-| [`eslint-plugin-nextjs-enforce-runtime-edge`](https://www.npmjs.com/package/eslint-plugin-nextjs-enforce-runtime-edge) | 570 | — | Enforce edge runtime for Cloudflare |
+| [`eslint-plugin-nextjs-enforce-runtime-edge`](https://www.npmjs.com/package/eslint-plugin-nextjs-enforce-runtime-edge) | 570 | — | Legacy, deprecated: enforce edge runtime for next-on-pages |
 | [`@rkristelijn/eslint-plugin-mui`](https://www.npmjs.com/package/@rkristelijn/eslint-plugin-mui) | 1,777 | — | Extended custom ESLint rules for MUI |
 
 ### Plugins & examples
